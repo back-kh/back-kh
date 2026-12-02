@@ -1,4 +1,4 @@
-## Document AI for Digital Humanities and Preservation (Main Focus)
+## Document AI for Digital Humanities and Heritage Preservation (Main Focus)
 
 - Focus on Document AI, with over 10+ years of experience in document analysis and low-resource language processing. Research includes building datasets for historical and low-resource documents across Asian languages and scripts, and developing methods for document enhancement and understanding, including layout analysis and question answering.
 ### Additional skills (Personal Interests)
